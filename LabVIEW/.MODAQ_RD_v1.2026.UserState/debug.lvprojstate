@@ -1,4 +1,19 @@
 <Configuration>
+  <Target name="MODAQ-4">
+    <EnableDebuggingForAllVIs></EnableDebuggingForAllVIs>
+    <VI name="System Status Monitor (SubVI).vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
   </Target>
