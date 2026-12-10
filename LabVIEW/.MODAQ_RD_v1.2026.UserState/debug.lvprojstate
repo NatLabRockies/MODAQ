@@ -1,7 +1,7 @@
 <Configuration>
   <Target name="MODAQ-4">
-    <EnableDebuggingForAllVIs></EnableDebuggingForAllVIs>
-    <VI name="System Status Monitor (SubVI).vi">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="3ph Power Main (SubVI).vi">
       <Breakpoints>
         <NodeIndexes>
         </NodeIndexes>
@@ -10,7 +10,11 @@
       </Breakpoints>
       <Probes>
         <Generic>
+          <SignalUID value="773"/>
         </Generic>
+        <Smart>
+          <Probe signalUID="1379" menuID="-1" itemID="-1" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\default\StringProbe.vi"/>
+        </Smart>
       </Probes>
     </VI>
   </Target>

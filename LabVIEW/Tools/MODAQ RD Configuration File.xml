@@ -170,7 +170,7 @@ user1@your_email.com</Val>
 </String>
 <String>
 <Name>Raw Mode</Name>
-<Val>Interval</Val>
+<Val>Continuous</Val>
 </String>
 <I32>
 <Name>Raw Interval (min)</Name>
